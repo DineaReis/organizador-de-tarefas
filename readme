@@ -1,0 +1,40 @@
+# Organizador de Tarefas
+
+Um projeto simples desenvolvido com HTML, CSS e JavaScript para praticar manipulação do DOM e eventos.
+
+## Funcionalidades
+
+* Adicionar novas tarefas.
+* Marcar tarefas como concluídas.
+* Remover tarefas da lista.
+* Interface simples e intuitiva.
+
+## Tecnologias Utilizadas
+
+* HTML5
+* CSS3
+* JavaScript
+
+## Como Utilizar
+
+1. Digite uma tarefa no campo de texto.
+2. Clique em **Adicionar Tarefa**.
+3. Clique sobre uma tarefa para marcá-la como concluída.
+4. Clique em **Remover** para excluir uma tarefa da lista.
+
+## Objetivo
+
+Praticar conceitos de JavaScript como:
+
+* Eventos DOM (`addEventListener`)
+* Manipulação de elementos
+* Seletores DOM
+* `classList`
+* `removeChild()`
+* Criação dinâmica de elementos
+
+
+## Desenvolvedor
+
+Desenvolvido por: 
+* Dinea Reis
